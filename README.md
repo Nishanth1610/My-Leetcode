@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/Nishanth1610/My-Leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Nishanth1610/My-Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0041-first-missing-positive](https://github.com/Nishanth1610/My-Leetcode/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/Nishanth1610/My-Leetcode/tree/master/0046-permutations) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/Nishanth1610/My-Leetcode/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/0047-permutations-ii) |
 | [0268-missing-number](https://github.com/Nishanth1610/My-Leetcode/tree/master/0268-missing-number) |
 ## Backtracking
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/Nishanth1610/My-Leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Nishanth1610/My-Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/Nishanth1610/My-Leetcode/tree/master/0151-reverse-words-in-a-string) |
 ## Recursion
