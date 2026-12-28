@@ -181,4 +181,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/Nishanth1610/My-Leetcode/tree/master/0164-maximum-gap) |
+## Database
+|  |
+| ------- |
+| [0178-rank-scores](https://github.com/Nishanth1610/My-Leetcode/tree/master/0178-rank-scores) |
 <!---LeetCode Topics End-->
