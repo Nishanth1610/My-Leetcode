@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/Nishanth1610/My-Leetcode/tree/master/0164-maximum-gap) |
 | [0212-word-search-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/0212-word-search-ii) |
 | [0268-missing-number](https://github.com/Nishanth1610/My-Leetcode/tree/master/0268-missing-number) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/Nishanth1610/My-Leetcode/tree/master/0472-concatenated-words) |
 | [3525-find-x-value-of-array-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/3525-find-x-value-of-array-ii) |
 ## Hash Table
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Nishanth1610/My-Leetcode/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/Nishanth1610/My-Leetcode/tree/master/0268-missing-number) |
 | [0415-add-strings](https://github.com/Nishanth1610/My-Leetcode/tree/master/0415-add-strings) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1518-water-bottles](https://github.com/Nishanth1610/My-Leetcode/tree/master/1518-water-bottles) |
 | [3100-water-bottles-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/3100-water-bottles-ii) |
 | [3525-find-x-value-of-array-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/3525-find-x-value-of-array-ii) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/0047-permutations-ii) |
 | [0164-maximum-gap](https://github.com/Nishanth1610/My-Leetcode/tree/master/0164-maximum-gap) |
 | [0268-missing-number](https://github.com/Nishanth1610/My-Leetcode/tree/master/0268-missing-number) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/Nishanth1610/My-Leetcode/tree/master/0472-concatenated-words) |
 ## Backtracking
 |  |
