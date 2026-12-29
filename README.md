@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/Nishanth1610/My-Leetcode/tree/master/0164-maximum-gap) |
 | [0212-word-search-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/0212-word-search-ii) |
 | [0268-missing-number](https://github.com/Nishanth1610/My-Leetcode/tree/master/0268-missing-number) |
+| [0472-concatenated-words](https://github.com/Nishanth1610/My-Leetcode/tree/master/0472-concatenated-words) |
 | [3525-find-x-value-of-array-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/3525-find-x-value-of-array-ii) |
 ## Hash Table
 |  |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Nishanth1610/My-Leetcode/tree/master/0091-decode-ways) |
 | [0118-pascals-triangle](https://github.com/Nishanth1610/My-Leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/0119-pascals-triangle-ii) |
+| [0472-concatenated-words](https://github.com/Nishanth1610/My-Leetcode/tree/master/0472-concatenated-words) |
 ## Binary Search
 |  |
 | ------- |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/0047-permutations-ii) |
 | [0164-maximum-gap](https://github.com/Nishanth1610/My-Leetcode/tree/master/0164-maximum-gap) |
 | [0268-missing-number](https://github.com/Nishanth1610/My-Leetcode/tree/master/0268-missing-number) |
+| [0472-concatenated-words](https://github.com/Nishanth1610/My-Leetcode/tree/master/0472-concatenated-words) |
 ## Backtracking
 |  |
 | ------- |
@@ -82,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0214-shortest-palindrome](https://github.com/Nishanth1610/My-Leetcode/tree/master/0214-shortest-palindrome) |
 | [0394-decode-string](https://github.com/Nishanth1610/My-Leetcode/tree/master/0394-decode-string) |
 | [0415-add-strings](https://github.com/Nishanth1610/My-Leetcode/tree/master/0415-add-strings) |
+| [0472-concatenated-words](https://github.com/Nishanth1610/My-Leetcode/tree/master/0472-concatenated-words) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Nishanth1610/My-Leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 ## Stack
 |  |
@@ -120,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Nishanth1610/My-Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/Nishanth1610/My-Leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0472-concatenated-words](https://github.com/Nishanth1610/My-Leetcode/tree/master/0472-concatenated-words) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -141,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0211-design-add-and-search-words-data-structure](https://github.com/Nishanth1610/My-Leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/Nishanth1610/My-Leetcode/tree/master/0212-word-search-ii) |
+| [0472-concatenated-words](https://github.com/Nishanth1610/My-Leetcode/tree/master/0472-concatenated-words) |
 ## Matrix
 |  |
 | ------- |
